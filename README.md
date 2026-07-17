@@ -73,8 +73,7 @@ Black Stamp is currently being developed as a university graduation project. The
 
 **Berke Çağlar**
 
-Information Systems and Technologies Student  
-Istanbul Okan University
+Software Developer
 
 ---
 
