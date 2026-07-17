@@ -5,9 +5,6 @@
 # 🎮 Black Stamp
 
 > A story-driven 2D pixel art game developed with Unity.
-# 🎮 Black Stamp
-
-> A story-driven 2D pixel art game developed with Unity.
 
 Black Stamp is a narrative-focused 2D pixel art game where every decision influences the course of the story. Players take on the role of a protagonist searching for his missing daughter while uncovering mysteries hidden throughout a dark and atmospheric world.
 
