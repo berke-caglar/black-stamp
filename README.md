@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="Logo.png" width="300" alt="Black Stamp Logo">
+</p>
+
+# 🎮 Black Stamp
+
+> A story-driven 2D pixel art game developed with Unity.
 # 🎮 Black Stamp
 
 > A story-driven 2D pixel art game developed with Unity.
